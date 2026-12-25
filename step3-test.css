@@ -68,7 +68,7 @@ section h2 {
     color: #006400;
 }
 
-#about p {
+#section1 p {
     font-size: 15px;
     margin-top: 0;
     margin-bottom: 0;
@@ -76,14 +76,14 @@ section h2 {
     padding: 5px;
 }
 
-#about img {
-    max-width: 100%;
+#section1 img {
+    max-width: 500%;
     height: auto;
     margin: 18px auto;
-    border-radius: 5px;
+    border-radius: 10px;
 }
 
-#section2 .menu-list{
+#section2 .menu-list {
     display: flex;
     justify-content: center;
     gap: 20px;
@@ -91,7 +91,7 @@ section h2 {
     margin-top: 20px;
 }
 
-#section2 .menu-card{
+#section2 .menu-card {
     background-color: #fff;
     width: 160px;
     padding: 15px;
@@ -107,7 +107,7 @@ section h2 {
     border-radius: 5px;
 }
 
-#section2 .menu-card p{
+#section2 .menu-card p {
     font-size: 14px;
     margin: 1-px 0;
 }
@@ -130,8 +130,8 @@ section3 {
 }
 
 #section3 input[type="text"],
-#section3 input[type="email"],
-#section3 textarea{
+#section3 input[type="name"],
+#section3 textarea {
     width: 100%;
     padding: 10px;
     margin-bottom: 15px;
